@@ -9,8 +9,8 @@ const posts = [
   { title: "Building Scalable Web Applications with React", category: "Tech", date: "Aug 15, 2025", desc: "Exploring modern React patterns and best practices for creating maintainable, scalable applications that can grow with your business needs.", img: "images/image7.jpeg" },
   {title: "Digital Nomad Life: The Reality Check", desc: "The honest truth about working remotely while traveling, including the challenges nobody talks about.", category: "Travel",date: "Dec 5, 2024" , img : "images/image8.jpeg"},
   {title: "Fermentation 101: Making Your Own Kimchi",desc: "Learn the ancient art of fermentation by making traditional Korean kimchi at home with simple ingredients.",category: "Food",date: "Dec 24, 2024",img : "images/image9.jpeg"},
-  {title: "Machine Learning in 2025: What's Next?",desc: "Analyzing the latest trends in AI and machine learning, from large language models to computer vision breakthroughs.",category: "Tech",date: "Jan 08, 2024",img: "images/image10.jpeg"}
-
+  {title: "Machine Learning in 2025: What's Next?",desc: "Analyzing the latest trends in AI and machine learning, from large language models to computer vision breakthroughs.",category: "Tech",date: "Jan 08, 2024",img: "images/image10.jpeg"},
+  {title: "CSS Grid vs Flexbox: When to Use Each",desc: "A practical guide to choosing between CSS Grid and Flexbox for different layout challenges in modern web design.",category: "Tech",date: "Dec 28,2021", img: "images/image11.png" }
 ];
 
 const postsPerPage = 3;
