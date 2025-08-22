@@ -1,0 +1,109 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+  background: linear-gradient(270deg, #a8d0fb , pink);
+  color: white;
+}
+header{
+  text-align: center;
+  padding: 15px;
+  background:  linear-gradient(270deg , pink , #a8d0fb);
+  height: 80px;
+}
+.filter{
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+  gap: 10px;
+  text-align: center;
+
+
+}
+.filter button{
+  background: palevioletred;
+  border-radius: 12px;
+  padding: 8px 15px;
+  cursor: pointer;
+  width: 5rem;
+  height: 3rem;
+  font-weight: 600;
+}
+.filter button:hover{
+  background-color: blueviolet;
+  color: white;
+  font-size: 1.2rem;
+}
+.filter button.active {
+  background: #96dfe1;
+  border: 3px solid white;
+  color: black;
+}
+.blog-container{
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit,minmax(250px , 1fr));
+  padding: 3rem;
+  max-width: 1200px;
+  margin: auto;
+}
+.card{
+  background: #f5f5f58b;
+  color: black;
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img{
+  width: 100%;
+  border-radius: 5px;
+  height: 150px;
+}
+.card h3{
+  margin: 10px 0 5px;
+}
+.card p{
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+.card hr{
+  border: 1px solid black;
+}
+.date{
+  font-size: 14px;
+  color: gray;
+}
+.pagination{
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px;
+}
+.pagination button{
+  padding: 6px 12px;
+  background: palevioletred;
+  border-radius: 12px;
+  padding: 8px 15px;
+  cursor: pointer;
+  width: 5rem;
+  height: 3rem;
+  font-weight: 600;
+}
+.pagination button:hover {
+  background-color: blueviolet;
+  color: white;
+  font-size: 1rem;
+}
+.pagination button.active {
+  background: #96dfe1;
+  border: 3px solid white;
+  color: black;
+}
+
